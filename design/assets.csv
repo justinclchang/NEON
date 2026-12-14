@@ -1,0 +1,4 @@
+id,role,type,description,size/ratio,style line ref,source
+arena-grid,world floor,procedural-webgl,Perspective neon grid arena with modular platforms,world-space,STYLE FORMULA,generate
+player-avatar,player character,procedural-webgl,Readable humanoid combat silhouette with cyan or orange team lights,world-space,STYLE FORMULA,generate
+hud-overlay,interface,html-css,Apple-light competitive HUD with restrained blue actions and kinetic score typography,responsive,STYLE FORMULA,generate
